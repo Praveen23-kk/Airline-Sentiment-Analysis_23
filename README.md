@@ -84,7 +84,9 @@ https://www.kaggle.com/datasets/tango911/airline-sentiment-tweets
 5. Create WordClouds per sentiment class  
 6. Convert text into TF-IDF / Bag-of-Words vectors  
 7. Train ML models (Naive Bayes / Logistic Regression / SVM etc.)  
-8. Evaluate using accuracy & confusion matrix  
+8. Evaluate using accuracy & confusion matrix
+
+https://excalidraw.com/#room=c920f29d8f6eb32d3363,wi4Hrnw837srHfdQdOugJg   
 
 ---
 
