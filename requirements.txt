@@ -1,0 +1,8 @@
+pandas
+matplotlib
+seaborn
+wordcloud
+nltk
+scikit-learn
+notebook
+streamlit
